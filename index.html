@@ -26,9 +26,16 @@
       box-shadow: 0 10px 28px rgba(0,0,0,.1);
     }
     .project-card img {
-      transition: transform .35s ease;
-      cursor: pointer;
+  height: 220px;              /* KUNCI tinggi */
+  width: 100%;
+  object-fit: scale-down;    
+    border-bottom: 1px solid #eee;      /* crop otomatis, tetap rapi */
+  transition: transform .35s ease;
+  cursor: pointer;
     }
+
+
+    
     .project-card:hover img { transform: scale(1.08); }
   </style>
 </head>
@@ -103,11 +110,16 @@
       <!-- Project 1 -->
       <div class="col-md-6">
         <div class="card project-card h-100">
-          <img src="assets/chatbot.png" class="card-img-top" alt="Academic Chatbot"
-               data-bs-toggle="modal" data-bs-target="#projectModal"
-               data-title="Academic Chatbot (RASA)"
-               data-img="assets/chatbot.png"
-               data-github="https://github.com/yourusername/academic-chatbot" data-demo="#">
+<img src="assets/chatbot.png"
+     class="card-img-top project-img-chatbot"
+     alt="Academic Chatbot"
+     data-bs-toggle="modal"
+     data-bs-target="#projectModal"
+     data-title="Academic Chatbot (RASA)"
+     data-img="assets/chatbot.png"
+     data-github="https://github.com/yourusername/academic-chatbot"
+     data-demo="#">
+
           <div class="card-body">
             <h5 class="card-title">Academic Chatbot (RASA)</h5>
             <p class="card-text text-muted">NLP-based academic chatbot with Flask dashboard and ticketing.</p>
@@ -157,7 +169,7 @@
           <img src="assets/incident.png" class="card-img-top" alt="incident"
                data-bs-toggle="modal" data-bs-target="#projectModal"
                data-title="WhatsApp Helpdesk System"
-               data-img="assets/helpdesk.png"
+               data-img="assets/incident.png"
                data-github="https://github.com/yourusername/incident" data-demo="#">
           <div class="card-body">
             <h5 class="card-title">WhatsApp Helpdesk System</h5>
